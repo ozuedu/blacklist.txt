@@ -6230,3 +6230,4 @@
 34.158.81.25 # Gozcu AI ile bloklandi - 2026-12-15 05:00 (auto)
 187.7.205.88 # Gozcu AI ile bloklandi - 2026-12-15 14:10 (auto)
 35.195.24.67 # Gozcu AI ile bloklandi - 2026-12-15 20:40 (auto)
+35.240.20.21 # Gozcu AI ile bloklandi - 2026-12-15 20:50 (auto)
