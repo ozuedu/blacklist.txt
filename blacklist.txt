@@ -6242,3 +6242,4 @@
 184.75.208.74 # Gozcu AI ile bloklandi - 2026-12-19 20:00 (auto)
 185.242.4.114 # Gozcu AI ile bloklandi - 2026-12-19 20:40 (auto)
 68.235.36.19 # Gozcu AI ile bloklandi - 2026-12-19 21:30 (auto)
+213.152.162.19 # Gozcu AI ile bloklandi - 2026-12-19 22:50 (auto)
