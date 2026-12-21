@@ -6259,3 +6259,4 @@
 35.207.207.192 # Gozcu AI ile bloklandi - 2026-12-21 19:20 (auto)
 35.206.142.213 # Gozcu AI ile bloklandi - 2026-12-21 19:20 (auto)
 35.206.208.193 # Gozcu AI ile bloklandi - 2026-12-21 19:20 (auto)
+35.206.228.55 # Gozcu AI ile bloklandi - 2026-12-21 19:40 (auto)
